@@ -1,0 +1,19 @@
+name = "brreg-entity-lookup"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "db-brreg-entity-lookup"
+database_id = "5427b548-3f75-4b14-9f15-0c4a50487230"
+
+[triggers]
+crons = ["0 */6 * * *"]
+
+[observability]
+enabled = true
+
+[vars]
+PRODUCT_SLUG = "brreg-entity-lookup"
+SOURCE_URL = "https://data.brreg.no/enhetsregisteret/api/docs/index.html"
